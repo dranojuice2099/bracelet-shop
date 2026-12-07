@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thread & Ember — Custom Bracelets</title>
+<meta name="description" content="Handcrafted custom bracelets. Sizes, colors, prices — built to order.">
+<style>
+  :root{
+    --ink:#1a1a2e; --paper:#f7f3ec; --ember:#e85d4c; --brass:#c9a227;
+    --sage:#9bb583; --plum:#6b3fa0; --frost:#b8d4e3; --berry:#8b3a62;
+    --gold:#d4a017; --teal:#2a9d8f; --coral:#ff6f61; --lilac:#c9b1bd;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Georgia',serif;background:var(--paper);color:var(--ink);line-height:1.5}
+  header{background:var(--ink);color:var(--paper);padding:3rem 1.5rem;text-align:center}
+  header h1{font-size:2.4rem;letter-spacing:.04em;font-weight:normal}
+  header p{color:var(--brass);margin-top:.5rem;font-style:italic}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.5rem;max-width:1100px;margin:2rem auto;padding:0 1.5rem}
+  .card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 2px 10px rgba(26,26,46,.08);transition:transform .2s}
+  .card:hover{transform:translateY(-4px)}
+  .swatch{height:140px;display:flex;align-items:center;justify-content:center;font-size:2rem}
+  .card-body{padding:1rem 1.2rem 1.4rem}
+  .card h2{font-size:1.15rem;font-weight:normal}
+  .meta{display:flex;justify-content:space-between;margin-top:.6rem;font-size:.9rem;color:#666}
+  .price{color:var(--ember);font-weight:bold}
+  .tag{display:inline-block;font-size:.7rem;padding:.15rem .5rem;border-radius:999px;background:var(--frost);color:var(--ink);margin-top:.4rem}
+  footer{text-align:center;padding:2rem;color:#888;font-size:.85rem}
+  @media(max-width:600px){header h1{font-size:1.8rem}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Thread & Ember</h1>
+  <p>Custom bracelets, made to order</p>
+</header>
+<div class="grid">
+  <div class="card">
+    <div class="swatch" style="background:#e85d4c">&#10084;</div>
+    <div class="card-body">
+      <h2>Sunrise Cord</h2>
+      <p style="font-size:.85rem;color:#666;margin-top:.3rem">Waxed cotton cord, brass clasp</p>
+      <span class="tag">Size: 7 in</span>
+      <div class="meta"><span class="price">$18</span><span>in stock</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="swatch" style="background:#b8d4e3">&#10084;</div>
+    <div class="card-body">
+      <h2>Frost Beaded</h2>
+      <p style="font-size:.85rem;color:#666;margin-top:.3rem">Glass seed beads, silver wire</p>
+      <span class="tag">Size: 6.5 in</span>
+      <div class="meta"><span class="price">$22</span><span>in stock</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="swatch" style="background:#6b3fa0">&#10084;</div>
+    <div class="card-body">
+      <h2>Plum Wrap</h2>
+      <p style="font-size:.85rem;color:#666;margin-top:.3rem">Leather wrap, gold-tone button</p>
+      <span class="tag">Size: 7.5 in</span>
+      <div class="meta"><span class="price">$24</span><span>in stock</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="swatch" style="background:#9bb583">&#10084;</div>
+    <div class="card-body">
+      <h2>Sage Knot</h2>
+      <p style="font-size:.85rem;color:#666;margin-top:.3rem">Hemp cord, macrame knot</p>
+      <span class="tag">Size: 7 in</span>
+      <div class="meta"><span class="price">$16</span><span>in stock</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="swatch" style="background:#8b3a62">&#10084;</div>
+    <div class="card-body">
+      <h2>Berry Stack</h2>
+      <p style="font-size:.85rem;color:#666;margin-top:.3rem">Stackable set of three, elastic</p>
+      <span class="tag">Size: fits most</span>
+      <div class="meta"><span class="price">$28</span><span>in stock</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="swatch" style="background:#c9a227">&#10084;</div>
+    <div class="card-body">
+      <h2>Brass Anchor</h2>
+      <p style="font-size:.85rem;color:#666;margin-top:.3rem">Stainless steel chain, anchor charm</p>
+      <span class="tag">Size: 8 in</span>
+      <div class="meta"><span class="price">$32</span><span>in stock</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="swatch" style="background:#2a9d8f">&#10084;</div>
+    <div class="card-body">
+      <h2>Teal Tide</h2>
+      <p style="font-size:.85rem;color:#666;margin-top:.3rem">Ocean glass beads, silver clasp</p>
+      <span class="tag">Size: 7 in</span>
+      <div class="meta"><span class="price">$26</span><span>in stock</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="swatch" style="background:#ff6f61">&#10084;</div>
+    <div class="card-body">
+      <h2>Coral Twist</h2>
+      <p style="font-size:.85rem;color:#666;margin-top:.3rem">Braided nylon, sliding knot</p>
+      <span class="tag">Size: 6.5–8 in</span>
+      <div class="meta"><span class="price">$20</span><span>in stock</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="swatch" style="background:#c9b1bd">&#10084;</div>
+    <div class="card-body">
+      <h2>Lilac Dream</h2>
+      <p style="font-size:.85rem;color:#666;margin-top:.3rem">Pearl accents, silver chain</p>
+      <span class="tag">Size: 7 in</span>
+      <div class="meta"><span class="price">$30</span><span>in stock</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="swatch" style="background:#d4a017">&#10084;</div>
+    <div class="card-body">
+      <h2>Gold Ember</h2>
+      <p style="font-size:.85rem;color:#666;margin-top:.3rem">Mixed metal beads, magnetic clasp</p>
+      <span class="tag">Size: 7 in</span>
+      <div class="meta"><span class="price">$34</span><span>in stock</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="swatch" style="background:#1a1a2e">&#10084;</div>
+    <div class="card-body">
+      <h2>Ink Minimal</h2>
+      <p style="font-size:.85rem;color:#666;margin-top:.3rem">Matte black cord, single stone</p>
+      <span class="tag">Size: 7 in</span>
+      <div class="meta"><span class="price">$19</span><span>in stock</span></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="swatch" style="background:#e8eef2">&#10084;</div>
+    <div class="card-body">
+      <h2>Winter Solstice</h2>
+      <p style="font-size:.85rem;color:#666;margin-top:.3rem">Silver-tone chain, snowflake charm</p>
+      <span class="tag">Size: 7.5 in</span>
+      <div class="meta"><span class="price">$27</span><span>in stock</span></div>
+    </div>
+  </div>
+</div>
+<footer>Thread & Ember &mdash; every piece made to order &mdash; ships in 3–5 business days</footer>
+</body>
+</html>
